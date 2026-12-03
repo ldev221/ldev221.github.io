@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ldev221</title>
+<meta name="description" content="ldev221 的个人主页 — 在校学生,科研入门中">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1f2328;
+    --muted: #6e7781;
+    --line: #eaeef2;
+    --accent: #0969da;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --line: #21262d;
+      --accent: #4493f8;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 96px 24px 64px;
+  }
+  h1 { font-size: 1.6rem; font-weight: 650; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); margin-top: 6px; font-size: 0.98rem; }
+  section { margin-top: 56px; }
+  h2 {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  p { font-size: 0.98rem; }
+  ul { list-style: none; }
+  li { padding: 7px 0; font-size: 0.96rem; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: none; }
+  li .when { color: var(--muted); font-size: 0.85rem; margin-right: 10px; font-variant-numeric: tabular-nums; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .links a { margin-right: 20px; font-size: 0.95rem; }
+  footer {
+    margin-top: 72px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ldev221</h1>
+    <p class="tagline">在校学生 · 科研入门中</p>
+  </header>
+
+  <section>
+    <h2>关于</h2>
+    <p>你好,我是 ldev221。目前在校学生,刚开始接触科研:读论文、复现实验、写代码,慢慢建立自己的研究工作流。</p>
+  </section>
+
+  <section>
+    <h2>现在</h2>
+    <ul>
+      <li><span class="when">在学</span>科研方法、论文阅读与写作</li>
+      <li><span class="when">在做</span>把想法变成能跑的代码</li>
+      <li><span class="when">相信</span>多读、多做、多记录</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>链接</h2>
+    <p class="links">
+      <a href="https://github.com/ldev221">GitHub</a>
+      <a href="mailto:your-email@example.com">Email</a>
+    </p>
+  </section>
+
+  <footer>© 2026 ldev221 · 简洁至上</footer>
+</main>
+</body>
+</html>
